@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cat_study">#3F51B5</color>
+    <color name="cat_work">#F57C00</color>
+    <color name="cat_personal">#2E7D32</color>
+    <color name="overdue">#D32F2F</color>
+    <color name="muted">#757575</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

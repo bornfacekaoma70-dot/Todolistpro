@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">To-Do List</string>
+    <string name="my_tasks">My Tasks</string>
+    <string name="summary">%1$d of %2$d done</string>
+    <string name="add_task">Add task</string>
+    <string name="hint_task">Task</string>
+    <string name="category">Category</string>
+    <string name="due_date">Due date</string>
+    <string name="set_due_date">Set due date</string>
+    <string name="clear">Clear</string>
+    <string name="all">All</string>
+    <string name="study">Study</string>
+    <string name="work">Work</string>
+    <string name="personal">Personal</string>
+    <string name="no_due_date">No due date</string>
+    <string name="empty_hint">No tasks here yet.\nTap Add task to create one.</string>
+    <string name="manage">Manage</string>
+    <string name="category_name">Category name</string>
+    <string name="delete_task">Delete task</string>
+</resources>
